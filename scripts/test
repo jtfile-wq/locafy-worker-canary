@@ -1,0 +1,3 @@
+#!/bin/sh
+# canary check: passes when the repo is intact
+test -f README.md
